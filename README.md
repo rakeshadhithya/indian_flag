@@ -49,12 +49,6 @@ The focus of this project is not manual coding, but rather:
 
 ---
 
-## 📷 Demo
-
-_(Insert a GIF/MP4 of your animated flag here)_
-
----
-
 ## 📌 Why This Matters
 
 This project shows how **prompt engineering** is more than just “asking questions” — it’s about:
